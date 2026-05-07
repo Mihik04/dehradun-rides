@@ -1,0 +1,36 @@
+# Flutter
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/.packages
+**/.pub-cache/
+**/.pub/
+**/pubspec.lock   # keep this for apps, delete line if you want to track it
+
+# Android / iOS
+**/android/.gradle/
+**/android/local.properties
+**/android/key.properties        # signing keys — never commit
+**/*.jks                         # keystore files — never commit
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+
+# Backend (Node.js)
+backend/node_modules/
+backend/.env                     # secrets — never commit
+backend/.env.local
+backend/.env.production
+backend/dist/
+backend/logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/settings.json
+*.iml
